@@ -54,6 +54,12 @@ def login_form():
     return render_template("login_form.html")
 
 
+@app.route('/logout')
+def logout():
+    session.pop('email', None)
+    return redirect('/')
+
+
 if __name__ == "__main__":
     app.run(
         debug=True
