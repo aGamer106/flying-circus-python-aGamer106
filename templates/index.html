@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home</title>
+    <style>
+        .buttons{
+            display: inline-block;
+            position:relative;
+            float: right;
+            margin: 10px;
+            padding: 10px;
+            border-radius: 10px;
+            text-decoration: none;
+            background-color: springgreen;
+        }
+        .buttons:hover{
+            background-color: yellow;
+        }
+    </style>
+</head>
+<body>
+    <div style="width: 100%;">
+        <a href="{{ url_for('login_form') }}" class="buttons">LOGIN</a>
+        <a href="{{ url_for('register_form') }}" class="buttons">REGISTER</a>
+    </div>
+    <h1>Welcome to Flying Circus!</h1>
+    <p>Please see the attached links to perform actions.</p>
+{#    <a href=""#}
+</body>
+</html>

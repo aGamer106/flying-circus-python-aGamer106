@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<div>
+    <form action="" method="post">
+        {% if message %}
+            <p>
+                {{ message }}
+            </p>
+        {% endif %}
+        <label>USERNAME:</label><br>
+        <label>
+            <input name="username" type="email" placeholder="Username..."><br><br>
+        </label><br>
+        <label>PASSWORD:</label><br>
+        <label>
+            <input name="password" type="password" placeholder="Password..."><br><br>
+        </label>
+        <input type="submit" value="Log In"><br><br>
+    </form>
+</div>
+    <div>
+        <p>New here? <a href="{{ url_for('register_form') }}">Register</a></p>
+<!--        <form action="/register">-->
+<!--            <label>New ?</label>-->
+<!--            <input value="Register" type="submit">-->
+<!--        </form>-->
+    </div>
+</body>
+</html>
